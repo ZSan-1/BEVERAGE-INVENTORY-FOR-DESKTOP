@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "V2_BEVERAGE_INVENTORY_FOR_DESKTOP", "V2_BEVERAGE_INVENTORY_FOR_DESKTOP.csproj", "{EEFC6EE0-902C-4EBA-9104-F58934A0734A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEFC6EE0-902C-4EBA-9104-F58934A0734A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEFC6EE0-902C-4EBA-9104-F58934A0734A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEFC6EE0-902C-4EBA-9104-F58934A0734A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEFC6EE0-902C-4EBA-9104-F58934A0734A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A7C5E62B-7767-4675-BBBB-EE7ED40F82F4}
+	EndGlobalSection
+EndGlobal
